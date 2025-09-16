@@ -1,0 +1,28 @@
+# 🐪 Clasificador de Camélidos Sudamericanos
+
+Clasificador de imágenes que identifica especies de camélidos sudamericanos usando Redes Neuronales Convolucionales (CNN).
+
+## 🦙 Especies Soportadas
+
+- **Vicuña** (Vicugna vicugna)
+- **Guanaco** (Lama guanicoe)
+- **Llama** (Lama glama) 
+- **Alpaca** (Vicugna pacos)
+
+## 🚀 Características
+
+- ✅ Clasificación con CNN EfficientNetB0
+- ✅ Interfaz web con Streamlit
+- ✅ Soporte para upload y cámara
+- ✅ Visualización de probabilidades
+- ✅ Deployment ready
+
+## 📦 Instalación
+
+```bash
+git clone https://github.com/tuusuario/camelidos-classifier.git
+cd camelidos-classifier
+
+# Instalar dependencias
+pip install -r requirements.txt
+pip install -r app/requirements.txt
